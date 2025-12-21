@@ -273,7 +273,7 @@ export default function ProductPage() {
 
         <div className="grid grid-cols-2 gap-2">
           <Image
-            src="/images/2.JPG"
+            src="/images/2.jpg"
             alt="Gấp quần áo gọn gàng"
             width={150}
             height={150}
