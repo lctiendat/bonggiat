@@ -28,16 +28,16 @@ export function OrderForm({ onFocus, onBlur }: any) {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const packageToAmount = {
-      single: 1,
-      double: 2,
-      triple: 3,
+      single: 10,
+      double: 20,
+      triple: 30,
     } as const;
 
     const payload = {
       name: formData.name,
       phone: formData.phone,
       address: formData.address,
-      amount: packageToAmount[selectedPackage],
+      amount: packageToAmount[selectedPackage] + ' bóng giặt',
     };
     setLoading(true);
     try {
@@ -76,7 +76,7 @@ export function OrderForm({ onFocus, onBlur }: any) {
               fields: [
                 {
                   name: "Tên sản phẩm",
-                  value: "Móc treo hút chân không",
+                  value: "Bóng giặt quàn áo",
                   inline: false,
                 },
                 {
@@ -101,7 +101,12 @@ export function OrderForm({ onFocus, onBlur }: any) {
                 },
                 {
                   name: "Số tiền",
-                  value: packageToAmount[selectedPackage] == 1 ? "89.000": packageToAmount[selectedPackage] == 2 ? "139.000" : "229.000" ,
+                  value:
+                    packageToAmount[selectedPackage] == 10
+                      ? "69.000"
+                      : packageToAmount[selectedPackage] == 20
+                      ? "99.000"
+                      : "129.000",
                   inline: false,
                 },
               ],
@@ -207,14 +212,14 @@ export function OrderForm({ onFocus, onBlur }: any) {
                   </div>
                   <div>
                     <span className="font-bold text-gray-800 text-sm">
-                      Mua 1 cái
+                      Mua 10 bóng
                     </span>
                   </div>
                 </div>
                 <div className="ml-7">
                   <div className="flex items-baseline gap-2 mb-1">
                     <span className="text-sm font-bold text-orange-600">
-                      89.000đ
+                      69.000đ
                     </span>
                     <span className="text-xs line-through text-gray-500">
                       189.000đ
@@ -257,26 +262,30 @@ export function OrderForm({ onFocus, onBlur }: any) {
                     )}
                   </div>
                   <span className="font-bold text-gray-800 text-sm">
-                    Mua 2 cái
+                    Mua 20 bóng
                   </span>
                 </div>
                 <div className="ml-7">
                   <div className="flex items-baseline gap-2 mb-1">
                     <span className="text-sm font-bold text-orange-600">
-                      159.000đ
+                      99.000đ
                     </span>
                     <span className="text-xs line-through text-gray-500">
                       299.000đ
                     </span>
                   </div>
                   <div className="space-y-1">
+                    <div className="flex items-center gap-1 text-xs text-orange-600 font-medium">
+                      <Check className="w-3 h-3" />
+                      <span>Tặng 1 miếng lọc cống trị giá 25k</span>
+                    </div>
                     <div className="flex items-center gap-1 text-xs text-green-600 font-medium">
                       <Check className="w-3 h-3" />
                       <span>MIỄN SHIP toàn quốc</span>
                     </div>
                     <div className="flex items-center gap-1 text-xs text-orange-600 font-medium">
                       <Check className="w-3 h-3" />
-                      <span>Tiết kiệm 140.000đ</span>
+                      <span>Tiết kiệm 200.000đ</span>
                     </div>
                   </div>
                 </div>
@@ -312,26 +321,30 @@ export function OrderForm({ onFocus, onBlur }: any) {
                     )}
                   </div>
                   <span className="font-bold text-gray-800 text-sm">
-                    Mua 3 cái
+                    Mua 30 bóng
                   </span>
                 </div>
                 <div className="ml-7">
                   <div className="flex items-baseline gap-2 mb-1">
                     <span className="text-sm font-bold text-orange-600">
-                      229.000đ
+                      129.000đ
                     </span>
                     <span className="text-xs line-through text-gray-500">
                       459.000đ
                     </span>
                   </div>
                   <div className="space-y-1">
+                    <div className="flex items-center gap-1 text-xs text-orange-600 font-medium">
+                      <Check className="w-3 h-3" />
+                      <span>Tặng 2 miếng lọc cống trị giá 50k</span>
+                    </div>
                     <div className="flex items-center gap-1 text-xs text-green-600 font-medium">
                       <Check className="w-3 h-3" />
                       <span>MIỄN SHIP toàn quốc</span>
                     </div>
                     <div className="flex items-center gap-1 text-xs text-orange-600 font-medium">
                       <Check className="w-3 h-3" />
-                      <span>Tiết kiệm 230.000đ</span>
+                      <span>Tiết kiệm 330.000đ</span>
                     </div>
                   </div>
                 </div>

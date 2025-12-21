@@ -33,16 +33,10 @@ export default function ProductPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const images = [
-    "/images/1.png",
-    "/images/2.png",
-    "/images/3.png",
-    "/images/4.png",
-    "/images/5.png",
-    "/images/6.png",
-    "/images/7.png",
-    "/images/8.png",
-    "/images/9.png",
-    "/images/10.png",
+    "/images/6.jpg",
+    "/images/2.jpg",
+    "/images/3.jpg",
+    "/images/4.jpg",
   ];
 
   useEffect(() => {
@@ -125,7 +119,7 @@ export default function ProductPage() {
         <div className="flex items-center justify-center gap-2">
           <div className="bg-white rounded px-2 py-1">
             <span className="text-black font-bold text-xs">
-              MÓC TREO HÚT CHÂN KHÔNG
+              BÓNG GIẶT QUẦN ÁO
             </span>
           </div>
           <Badge className="bg-red-600 text-white border-0 text-xs animate-pulse">
@@ -180,16 +174,16 @@ export default function ProductPage() {
         </div>
         <div className="space-y-3">
           <div className="flex items-center justify-center gap-3">
-            <span className="text-4xl font-black">89K</span>
+            <span className="text-4xl font-black">69K</span>
             <div className="text-left">
-              <div className="text-xl line-through opacity-80">189K</div>
+              <div className="text-xl">/10 bóng</div>
               <Badge className="bg-yellow-400 text-red-600 border-0 font-bold text-xs">
                 -50% + MIỄN SHIP
               </Badge>
             </div>
           </div>
           <div className="text-center">
-            <p className="text-sm font-bold">🎁 Tiết kiệm ngay 100.000đ</p>
+            <p className="text-sm font-bold">🎁 Tiết kiệm ngay 30.000đ</p>
           </div>
           <div className="bg-black/50 backdrop-blur-sm rounded-lg p-3">
             <p className="text-center text-xs mb-2 font-bold">
@@ -259,10 +253,10 @@ export default function ProductPage() {
       <div className="p-4 space-y-4">
         <div className="text-center py-4 border-y-4 border-black bg-red-50">
           <h2 className="text-xl font-black text-black">
-            MÓC TREO TƯỜNG HÚT CHÂN KHÔNG
+            BÓNG GIẶT QUẦN ÁO SILICON
           </h2>
           <p className="text-xs text-gray-700 mt-1">
-            Tiện lợi - Bền đẹp - Tiết kiệm không gian
+            Tiện lợi - Sạch sẽ - An toàn
           </p>
         </div>
 
@@ -279,14 +273,14 @@ export default function ProductPage() {
 
         <div className="grid grid-cols-2 gap-2">
           <Image
-            src="/images/10.png"
+            src="/images/2.JPG"
             alt="Gấp quần áo gọn gàng"
             width={150}
             height={150}
             className="w-full rounded-lg shadow-md"
           />
           <Image
-            src="/images/2.png"
+            src="/images/3.jpg"
             alt="Sắp xếp khoa học"
             width={150}
             height={150}
@@ -295,100 +289,19 @@ export default function ProductPage() {
         </div>
 
         <Image
-          src="/images/3.png"
+          src="/images/5.jpg"
           alt="Tiện dụng"
           width={400}
           height={300}
           className="w-full rounded-lg shadow-md"
         />
-
-        <div className="grid grid-cols-2 gap-2">
-          <Image
-            src="/images/4.png"
-            alt="Xếp chồng dễ dàng"
-            width={200}
-            height={200}
-            className="w-full rounded-lg shadow-md"
-          />
-          <Image
-            src="/images/5.png"
-            alt="Màu trắng tinh tế"
-            width={200}
-            height={200}
-            className="w-full rounded-lg shadow-md"
-          />
-        </div>
-
         <Image
-          src="/images/9.png"
-          alt="Đựng đồ đa dạng"
+          src="/images/8.png"
+          alt="Tiện dụng"
           width={400}
           height={300}
           className="w-full rounded-lg shadow-md"
         />
-
-        <div className="grid grid-cols-2 gap-2">
-          <Image
-            src="/images/7.png"
-            alt="Màu pastel"
-            width={150}
-            height={150}
-            className="w-full rounded-lg shadow-md"
-          />
-          <Image
-            src="/images/8.png"
-            alt="Nhiều màu sắc"
-            width={150}
-            height={150}
-            className="w-full rounded-lg shadow-md"
-          />
-        </div>
-
-        <div className="bg-red-50 border-2 border-red-600 rounded-lg p-3 text-center">
-          <p className="text-red-600 font-bold text-sm">HÌNH THẬT SHOP CHỤP</p>
-          <p className="text-xs text-gray-700 mt-1">
-            100% sản phẩm như hình - Cam kết hoàn tiền nếu không giống
-          </p>
-        </div>
-
-        <Image
-          src="/images/image.png"
-          alt="Trong suốt tiện lợi"
-          width={400}
-          height={300}
-          className="w-full rounded-lg shadow-md"
-        />
-
-        <div className="grid grid-cols-4 gap-2">
-          <Image
-            src="/images/1.png"
-            alt="Màu be"
-            width={100}
-            height={100}
-            className="w-full rounded-lg shadow-md"
-          />
-          <Image
-            src="/images/6.png"
-            alt="Màu xám"
-            width={100}
-            height={100}
-            className="w-full rounded-lg shadow-md"
-          />
-          <Image
-            src="/images/11.png"
-            alt="Màu hồng"
-            width={100}
-            height={100}
-            className="w-full rounded-lg shadow-md"
-          />
-          <Image
-            src="/images/12.png"
-            alt="Màu xanh"
-            width={100}
-            height={100}
-            className="w-full rounded-lg shadow-md"
-          />
-        </div>
       </div>
 
       {/* Product Specs */}
@@ -400,26 +313,28 @@ export default function ProductPage() {
           <div className="flex justify-between py-2 border-b border-gray-300">
             <span className="text-gray-700">TÊN SẢN PHẨM:</span>
             <span className="font-bold text-black">
-              MÓC TREO HÚT CHÂN KHÔNG
+              BÓNG GIẶT QUẦN ÁO SILICON
             </span>
           </div>
           <div className="flex justify-between py-2 border-b border-gray-300">
             <span className="text-gray-700">CHẤT LIỆU:</span>
             <span className="font-bold text-black">
-              PET CAO CẤP, BỀN ĐẸP, CHỐNG XƯỚC
+              Silicon mềm, dẻo, đàn hồi
             </span>
           </div>
           <div className="flex justify-between py-2 border-b border-gray-300">
             <span className="text-gray-700">MÀU SẮC:</span>
-            <span className="font-bold text-black">TRẮNG TRONG SUỐT</span>
+            <span className="font-bold text-black">Trắng/Xám</span>
           </div>
           <div className="flex justify-between py-2">
             <span className="text-gray-700">KÍCH THƯỚC:</span>
-            <span className="font-bold text-black">40CM X 6 CM</span>
+            <span className="font-bold text-black"> 4 x 4cm</span>
           </div>
           <div className="flex justify-between py-2">
             <span className="text-gray-700">CÔNG DỤNG:</span>
-            <span className="font-bold text-black">TREO QUẦN ÁO, MÓC KHOÁ</span>
+            <span className="font-bold text-black">
+              Làm thẳng quần áo, tránh tình trạng rối và nhăn nheo
+            </span>
           </div>
         </div>
         <Button
@@ -439,12 +354,14 @@ export default function ProductPage() {
         <div className="space-y-2 mb-4">
           <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-lg p-3">
             <Check className="w-5 h-5 flex-shrink-0 text-yellow-400" />
-            <span className="text-sm font-bold">Mua 1 chỉ 89K + MIỄN SHIP</span>
+            <span className="text-sm font-bold">
+              Mua 10 bóng chỉ 69K + MIỄN SHIP
+            </span>
           </div>
           <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-lg p-3">
             <Check className="w-5 h-5 flex-shrink-0 text-yellow-400" />
             <span className="text-sm font-bold">
-              Mua 2 chỉ 159K + MIỄN SHIP (Tiết kiệm 18K)
+              Mua 20 bóng chỉ 99k + MIỄN SHIP + Tặng 1 miếng lọc cống
             </span>
           </div>
           <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-lg p-3">
@@ -485,7 +402,7 @@ export default function ProductPage() {
             <div>
               <h4 className="font-black text-base">CAM KẾT HÀNG CHÍNH HÃNG</h4>
               <p className="text-sm mt-1 opacity-90">
-                100% nhựa PP cao cấp, an toàn tuyệt đối. Hoàn tiền 200% nếu hàng
+                100% nhựa Silicon cao cấp, an toàn tuyệt đối. Hoàn tiền 200% nếu hàng
                 giả
               </p>
             </div>
@@ -519,13 +436,7 @@ export default function ProductPage() {
       </div>
 
       {/* Order Form */}
-      <OrderForm
-        id="order-form"
-        // onFocus={() => {
-        //   setHideCart(true);
-        // }}
-        // onBlur={() => setHideCart(false)}
-      />
+      <OrderForm id="order-form" />
 
       {/* Customer Reviews */}
       <div className="p-4 bg-gradient-to-br from-gray-50 to-white m-4 rounded-xl shadow-xl border-4 border-black">
@@ -569,11 +480,11 @@ export default function ProductPage() {
                 ))}
               </div>
               <p className="text-sm text-gray-800 mb-2">
-                Sản phẩm đúng như quảng cáo xoay là hút vào tường mình rất ưng,
-                hàng đóng gói cẩn thận sẽ quay lại ủng hộ shop tiếp
+                Bóng giặt bánh răng chống rối quần áo và giảm nhăn hiệu quả Sản
+                phẩm chất lượng tốt, dùng lâu dài
               </p>
               <Image
-                src="/images/reviews/1.png"
+                src="/images/reviews/1.jpg"
                 alt="Review"
                 width={100}
                 height={100}
@@ -604,10 +515,10 @@ export default function ProductPage() {
                 ))}
               </div>
               <p className="text-sm text-gray-800 mb-2">
-                Sản phẩm đẹp, giao hàng nhanh. Giá cũng tốt.
+                Sản phẩm chất lượng tốt, nhìn đẹp mắt, giặt cùng êm ái. Nên mua.
               </p>
               <Image
-                src="/images/reviews/2.png"
+                src="/images/reviews/2.jpg"
                 alt="Review"
                 width={100}
                 height={100}
@@ -636,43 +547,11 @@ export default function ProductPage() {
                 ))}
               </div>
               <p className="text-sm text-gray-800 mb-2">
-                Sản phẩm tuyệt vời, đã mua lần thứ 3 và vẫn rất hài lòng.
+                Banh giặt rất có tác dụng. Chống rối chống nhăn hiệu quả cực kì
+                tốt.
               </p>
               <Image
-                src="/images/reviews/3.png"
-                alt="Review"
-                width={100}
-                height={100}
-                className="rounded"
-              />
-            </div>
-          </div>
-        </div>
-        <div className="bg-white rounded-lg p-3 shadow-sm border border-gray-200">
-          <div className="flex items-start gap-3">
-            <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">
-              H
-            </div>
-            <div className="flex-1">
-              <div className="flex items-center justify-between mb-1">
-                <span className="font-bold text-black text-sm">
-                  Hồ Thị Thanh
-                </span>
-                <span className="text-xs text-gray-500">1 tuần trước</span>
-              </div>
-              <div className="flex gap-1 mb-2">
-                {[...Array(5)].map((_, i) => (
-                  <Star
-                    key={i}
-                    className="w-4 h-4 fill-yellow-400 text-yellow-400"
-                  />
-                ))}
-              </div>
-              <p className="text-sm text-gray-800 mb-2">
-                Móc rất bền đẹp, có thể tái sử dụng nhiều lần, giao hàng nhanh
-              </p>
-              <Image
-                src="/images/reviews/4.png"
+                src="/images/reviews/3.jpg"
                 alt="Review"
                 width={100}
                 height={100}
@@ -694,7 +573,7 @@ export default function ProductPage() {
             </div>
             <div>
               <p className="text-xs text-gray-500">Email</p>
-              <p className="font-bold text-black">support@shop.vn</p>
+              <p className="font-bold text-black">support@giadungiare.vn</p>
             </div>
           </div>
           <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
